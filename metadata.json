@@ -1,0 +1,7 @@
+{
+  "name": "Drive Mates",
+  "description": "A ride-hailing application that connects users with drivers. Users can browse available drivers, view their details, and book rides. Drivers can sign up and manage their profiles.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
